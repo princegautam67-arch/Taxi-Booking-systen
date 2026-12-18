@@ -1,0 +1,16 @@
+DB_HOST = "localhost"
+DB_USER = "root"
+DB_PASSWORD = ""
+DB_NAME = "Taxi_Booking_Final"
+
+APP_TITLE = "Taxi Booking"
+PRIMARY = "#008F83"
+DARK = "#075B55"
+BG = "#F3F7F7"
+WHITE = "#FFFFFF"
+TEXT = "#183331"
+MUTED = "#6B7C7A"
+
+MIN_RATE = 45
+SUGGESTED_RATE = 50
+MAX_RATE = 60
